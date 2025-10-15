@@ -1,0 +1,78 @@
+body {
+  background-image: url("pic/background.webp"); 
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #0d0d0d; 
+  color: #f5f5f5; 
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(255, 20, 147, 0.3);
+}
+
+caption {
+  font-size: 1.8em;
+  margin-bottom: 15px;
+  color: #ff69b4; 
+  font-family: 'Segoe UI', sans-serif;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+th, td {
+  border: 1px solid #333;
+  padding: 12px;
+  text-align: center;
+  font-family: 'Courier New', monospace;
+  background-color: #1a1a1a;
+}
+
+th {
+  background-color: #2c2c2c;
+  color: #ff69b4;
+  font-weight: bold;
+}
+
+td {
+  transition: background-color 0.3s ease;
+}
+
+td:hover {
+  background-color: #292929;
+}
+
+mark {
+  background-color: #ff1493; /* яркий эмо-розовый */
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+img {
+  display: block;
+  margin-left: 3px;
+  margin-right: 3px;
+  border-radius: 8px;
+  border: 2px solid #8b004f;
+  width: auto ;
+  height: 200px;
+  box-shadow: 0 0 15px #8b004f;
+  align-content: center;
+}
+
+.section {
+  margin: 30px auto;
+  padding: 30px;
+  width: 100%;
+  background-color:#1a1a1a; 
+  color: #f5f5f5; 
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(255, 20, 147, 0.3);
+  font-family: 'Courier New', monospace;
+  text-align: justify;
+}
